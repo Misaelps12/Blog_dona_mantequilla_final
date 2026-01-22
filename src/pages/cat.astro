@@ -1,0 +1,95 @@
+---
+// Importación del Layout principal para mantener el diseño base del sitio
+import Layout from "../layouts/Layout.astro";
+---
+
+
+<Layout>
+    <section class="bg-white py-24 sm:py-10">
+    
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+      <div
+        class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-3"
+      >
+        
+        <article class="flex flex-col items-start justify-between">
+          
+          <!--Imagen del gato -->
+          <div
+            class="relative w-full transition-transform duration-300 hover:scale-105"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1591429939960-b7d5add10b5c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z2F0byUyMHBlcnNhfGVufDB8fDB8fHww"
+              alt="Gato persa blanco sobre hierba verde durante el día"
+              class="aspect-[16/9] w-full rounded-2xl bg-gray-100 object-cover sm:aspect-[2/1] lg:aspect-[3/2]"
+            />
+            <div
+              class="absolute inset-0 rounded-2xl ring-1 ring-inset ring-gray-900/10"
+            >
+            </div>
+          </div>
+
+          <div class="max-w-xl">
+            
+            <!-- Fecha de la Publicación -->
+            <div class="mt-8 flex items-center gap-x-4 text-xs">
+              <time datetime="2026-03-16" class="text-gray-500"
+                >Mar 16, 2026</time
+              >
+            <!-- Etiqueta de categoría -->
+              <a
+                href="#"
+                class="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600 hover:bg-gray-100"
+                >Marketing</a
+              >
+            </div>
+
+            <!-- Título y Descripción -->
+            <div class="group relative">
+              <h3
+                class="mt-3 text-lg font-semibold leading-6 text-gray-900 group-hover:text-gray-600"
+              >
+                <a href="#">
+                  <span class="absolute inset-0"></span>
+                  Mejora tu tasa de conversión
+                </a>
+              </h3>
+              <p class="mt-5 line-clamp-3 text-sm leading-6 text-gray-600">
+                Illo sint voluptas. Error voluptates culpa eligendi. Hic vel
+                totam vitae illo. Non aliquid explicabo necessitatibus unde. Sed
+                exercitationem placeat consectetur nulla deserunt vel. Iusto
+                corrupti dicta.
+              </p>
+            </div>
+
+            <!-- Información del autor -->
+            <div
+              class="relative mt-8 flex items-center gap-x-4 transition-transform duration-300 hover:scale-105"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1519244703995-f4e0f30006d5?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                alt=""
+                class="h-10 w-10 rounded-full bg-gray-50 object-cover"
+              />
+              <div class="text-sm leading-6">
+                <p class="font-semibold text-gray-900">
+                  <a href="#">
+                    <span class="absolute inset-0"></span>
+                    Michael Foster
+                  </a>
+                </p>
+                <p class="text-gray-600">Co-Fundador / CTO</p>
+              </div>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+    
+  </section>
+</Layout>
